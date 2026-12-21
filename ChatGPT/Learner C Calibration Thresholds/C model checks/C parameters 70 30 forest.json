@@ -1,0 +1,9 @@
+[
+  {
+    "estimator__n_estimators":480,
+    "estimator__min_samples_leaf":1,
+    "estimator__max_samples":0.85,
+    "estimator__max_depth":6,
+    "estimator__criterion":"entropy"
+  }
+]

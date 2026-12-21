@@ -1,0 +1,11 @@
+[
+  {
+    "estimator__subsample":0.82,
+    "estimator__reg_alpha":0,
+    "estimator__n_estimators":340,
+    "estimator__max_depth":2,
+    "estimator__learning_rate":0.02,
+    "estimator__gamma":0.6,
+    "estimator__colsample_bytree":0.95
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "partition": "80_20",
+  "learner": "Forest",
+  "cv_auc_before_calibration": 0.8250893756042271,
+  "holdout_accuracy_at_0_50": 0.7884615384615384,
+  "holdout_balanced_accuracy_at_0_50": 0.7336601307189543,
+  "holdout_precision_at_0_50": 0.7692307692307693,
+  "holdout_recall_at_0_50": 0.5555555555555556,
+  "holdout_f1_at_0_50": 0.6451612903225806,
+  "holdout_roc_auc": 0.869281045751634,
+  "holdout_brier_score": 0.1429489479121718,
+  "threshold_with_highest_f1_on_holdout_diagnostic": 0.25
+}

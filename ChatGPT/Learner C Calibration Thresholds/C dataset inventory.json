@@ -1,0 +1,26 @@
+{
+  "input_file": "MLNN_assignment_data_2026A(1).xlsx",
+  "records_used": 776,
+  "feature_names": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "positive_fraction": 0.3492268041237113,
+  "missing_cells_per_feature": {
+    "Pregnancies": 25,
+    "Glucose": 39,
+    "BloodPressure": 63,
+    "SkinThickness": 230,
+    "Insulin": 416,
+    "BMI": 31,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 2
+  },
+  "header_row": 1
+}
