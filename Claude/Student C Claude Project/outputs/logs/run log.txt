@@ -1,0 +1,79 @@
+                                   step                   column  rows_affected                                                                                                                                                            detail
+                          read workbook                        -            776                                                                                                     header detected at zero-based row 1; fully blank rows dropped
+     parse numeric: missing_text_tokens              Pregnancies             25                                                                                                                                                                  
+          parse numeric: quoted_numbers              Pregnancies             43                                                                                                                                                                  
+             parse numeric: blank_cells                  Glucose             15                                                                                                                                                                  
+     parse numeric: missing_text_tokens                  Glucose             19                                                                                                                                                                  
+     parse numeric: unit_suffix_removed                  Glucose             66                                                                                                                                                                  
+             parse numeric: blank_cells            BloodPressure             17                                                                                                                                                                  
+     parse numeric: missing_text_tokens            BloodPressure              4                                                                                                                                                                  
+     parse numeric: unit_suffix_removed            BloodPressure             67                                                                                                                                                                  
+             parse numeric: blank_cells                  Insulin             47                                                                                                                                                                  
+               parse numeric: word_zero                  Insulin             16                                                                                                                                                                  
+     parse numeric: missing_text_tokens                      BMI             21                                                                                                                                                                  
+           parse numeric: decimal_comma                      BMI             27                                                                                                                                                                  
+     parse numeric: unit_suffix_removed                      BMI             58                                                                                                                                                                  
+          parse numeric: quoted_numbers DiabetesPedigreeFunction             37                                                                                                                                                                  
+           parse numeric: decimal_comma DiabetesPedigreeFunction             82                                                                                                                                                                  
+                         target mapping                  Outcome            776 mapped with explicit dictionary: {"0": 0, "0.0": 0, "1": 1, "1.0": 1, "false": 0, "neg": 0, "negative": 0, "no": 0, "pos": 1, "positive": 1, "true": 1, "yes": 1}
+    remove exact duplicate observations                      all              8                                                                                                                                             first occurrence kept
+                out-of-range -> missing            BloodPressure              9                                                                                                             plausible range [20, 200]; offending values: [-999.0]
+                out-of-range -> missing                      Age              2                                                                                                        plausible range [0, 120]; offending values: [-25.0, 500.0]
+zero -> missing (impossible/unrecorded)                  Glucose              5                                                                                                                                                       domain rule
+zero -> missing (impossible/unrecorded)            BloodPressure             33                                                                                                                                                       domain rule
+zero -> missing (impossible/unrecorded)            SkinThickness            227                                                                                                                                                       domain rule
+zero -> missing (impossible/unrecorded)                  Insulin            363                                                                                                                                                       domain rule
+zero -> missing (impossible/unrecorded)                      BMI             10                                                                                                                                                       domain rule
+               zeros kept (valid value)              Pregnancies            108                                                                                                                                         zero pregnancies is valid
+{
+  "raw_rows": 776,
+  "rows_after_cleaning": 768,
+  "positive_fraction": 0.3489583333333333
+}
+
+=== Random Forest 70-30: train 537 / test 231 ===
+  best CV AUC 0.8373; train AUC 0.9327
+  calibration chosen from training OOF Brier: sigmoid
+  done in 192s
+
+=== XGBoost 70-30: train 537 / test 231 ===
+  best CV AUC 0.8314; train AUC 0.8861
+  calibration chosen from training OOF Brier: sigmoid
+  done in 37s
+
+=== Random Forest 80-20: train 614 / test 154 ===
+  best CV AUC 0.8410; train AUC 0.9028
+  calibration chosen from training OOF Brier: sigmoid
+  done in 158s
+
+=== XGBoost 80-20: train 614 / test 154 ===
+  best CV AUC 0.8394; train AUC 0.8932
+  calibration chosen from training OOF Brier: sigmoid
+  done in 34s
+
+================ SUMMARY ================
+split         model                           variant  test_roc_auc  accuracy  precision  recall_sensitivity    f1
+70-30 Random Forest               tuned, uncalibrated         0.827     0.749      0.683               0.531 0.597
+70-30 Random Forest selected on training OOF: sigmoid         0.830     0.740      0.657               0.543 0.595
+70-30       XGBoost               tuned, uncalibrated         0.827     0.740      0.698               0.457 0.552
+70-30       XGBoost selected on training OOF: sigmoid         0.825     0.758      0.705               0.531 0.606
+80-20 Random Forest               tuned, uncalibrated         0.800     0.734      0.667               0.481 0.559
+80-20 Random Forest selected on training OOF: sigmoid         0.800     0.727      0.630               0.537 0.580
+80-20       XGBoost               tuned, uncalibrated         0.808     0.740      0.675               0.500 0.574
+80-20       XGBoost selected on training OOF: sigmoid         0.809     0.727      0.643               0.500 0.562
+split         model       method  selected_by_train_oof  brier    ece  roc_auc
+70-30 Random Forest uncalibrated                  False 0.1619 0.0451   0.8273
+70-30 Random Forest      sigmoid                   True 0.1617 0.0384   0.8301
+70-30 Random Forest     isotonic                  False 0.1639 0.0526   0.8271
+70-30       XGBoost uncalibrated                  False 0.1654 0.0572   0.8269
+70-30       XGBoost      sigmoid                   True 0.1631 0.0320   0.8254
+70-30       XGBoost     isotonic                  False 0.1640 0.0253   0.8250
+80-20 Random Forest uncalibrated                  False 0.1728 0.0509   0.8002
+80-20 Random Forest      sigmoid                   True 0.1749 0.0479   0.7998
+80-20 Random Forest     isotonic                  False 0.1739 0.0483   0.8067
+80-20       XGBoost uncalibrated                  False 0.1718 0.0668   0.8076
+80-20       XGBoost      sigmoid                   True 0.1715 0.0176   0.8089
+80-20       XGBoost     isotonic                  False 0.1722 0.0532   0.8066
+status
+PASS    47
+Finished in 456s. Outputs in /content/student_c_project/outputs

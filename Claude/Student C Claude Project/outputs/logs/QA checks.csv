@@ -1,0 +1,48 @@
+check,status,detail
+Random Forest 70-30: no train/test row overlap,PASS,"overlap=0; train=537, test=231"
+Random Forest 70-30: stratified class balance,PASS,"train positive 0.3482, test positive 0.3506"
+Random Forest 70-30: imputer fitted on training data only (medians = training medians),PASS,imputer statistics equal training medians: True
+Random Forest 70-30: preprocessing inside Pipeline (re-fitted per CV fold),PASS,"['imputer', 'model']"
+Random Forest 70-30: uncalibrated probabilities valid,PASS,"min=0.0171, max=0.7882, rows sum to 1: True"
+Random Forest 70-30: sigmoid probabilities valid,PASS,"min=0.0596, max=0.8682, rows sum to 1: True"
+Random Forest 70-30: isotonic probabilities valid,PASS,"min=0.0000, max=0.9309, rows sum to 1: True"
+Random Forest 70-30: Brier recomputed by hand,PASS,manual=0.161685
+Random Forest 70-30: thresholds chosen from training OOF only,PASS,Default 0.50=0.50; F1-optimal (train OOF)=0.40; Balanced-accuracy-optimal (train OOF)=0.40; High sensitivity: recall >= 0.80 (train OOF)=0.28; Cost-weighted: FN = 2 x FP (train OOF)=0.40
+Random Forest 70-30: reproducible refit gives identical test probabilities,PASS,atol=1e-12
+Random Forest 70-30: saved predictions reproduce reported AUC,PASS,0.830123
+XGBoost 70-30: no train/test row overlap,PASS,"overlap=0; train=537, test=231"
+XGBoost 70-30: stratified class balance,PASS,"train positive 0.3482, test positive 0.3506"
+XGBoost 70-30: imputer fitted on training data only (medians = training medians),PASS,imputer statistics equal training medians: True
+XGBoost 70-30: preprocessing inside Pipeline (re-fitted per CV fold),PASS,"['imputer', 'model']"
+XGBoost 70-30: uncalibrated probabilities valid,PASS,"min=0.1073, max=0.7526, rows sum to 1: True"
+XGBoost 70-30: sigmoid probabilities valid,PASS,"min=0.0833, max=0.8656, rows sum to 1: True"
+XGBoost 70-30: isotonic probabilities valid,PASS,"min=0.0000, max=0.9719, rows sum to 1: True"
+XGBoost 70-30: Brier recomputed by hand,PASS,manual=0.163092
+XGBoost 70-30: thresholds chosen from training OOF only,PASS,Default 0.50=0.50; F1-optimal (train OOF)=0.34; Balanced-accuracy-optimal (train OOF)=0.38; High sensitivity: recall >= 0.80 (train OOF)=0.26; Cost-weighted: FN = 2 x FP (train OOF)=0.38
+XGBoost 70-30: reproducible refit gives identical test probabilities,PASS,atol=1e-12
+XGBoost 70-30: saved predictions reproduce reported AUC,PASS,0.825432
+Random Forest 80-20: no train/test row overlap,PASS,"overlap=0; train=614, test=154"
+Random Forest 80-20: stratified class balance,PASS,"train positive 0.3485, test positive 0.3506"
+Random Forest 80-20: imputer fitted on training data only (medians = training medians),PASS,imputer statistics equal training medians: True
+Random Forest 80-20: preprocessing inside Pipeline (re-fitted per CV fold),PASS,"['imputer', 'model']"
+Random Forest 80-20: uncalibrated probabilities valid,PASS,"min=0.0291, max=0.7273, rows sum to 1: True"
+Random Forest 80-20: sigmoid probabilities valid,PASS,"min=0.0414, max=0.8945, rows sum to 1: True"
+Random Forest 80-20: isotonic probabilities valid,PASS,"min=0.0000, max=0.9552, rows sum to 1: True"
+Random Forest 80-20: Brier recomputed by hand,PASS,manual=0.174850
+Random Forest 80-20: thresholds chosen from training OOF only,PASS,Default 0.50=0.50; F1-optimal (train OOF)=0.24; Balanced-accuracy-optimal (train OOF)=0.36; High sensitivity: recall >= 0.80 (train OOF)=0.28; Cost-weighted: FN = 2 x FP (train OOF)=0.24
+Random Forest 80-20: reproducible refit gives identical test probabilities,PASS,atol=1e-12
+Random Forest 80-20: saved predictions reproduce reported AUC,PASS,0.799815
+XGBoost 80-20: no train/test row overlap,PASS,"overlap=0; train=614, test=154"
+XGBoost 80-20: stratified class balance,PASS,"train positive 0.3485, test positive 0.3506"
+XGBoost 80-20: imputer fitted on training data only (medians = training medians),PASS,imputer statistics equal training medians: True
+XGBoost 80-20: preprocessing inside Pipeline (re-fitted per CV fold),PASS,"['imputer', 'model']"
+XGBoost 80-20: uncalibrated probabilities valid,PASS,"min=0.1025, max=0.7398, rows sum to 1: True"
+XGBoost 80-20: sigmoid probabilities valid,PASS,"min=0.0630, max=0.8917, rows sum to 1: True"
+XGBoost 80-20: isotonic probabilities valid,PASS,"min=0.0000, max=0.9462, rows sum to 1: True"
+XGBoost 80-20: Brier recomputed by hand,PASS,manual=0.171490
+XGBoost 80-20: thresholds chosen from training OOF only,PASS,Default 0.50=0.50; F1-optimal (train OOF)=0.34; Balanced-accuracy-optimal (train OOF)=0.39; High sensitivity: recall >= 0.80 (train OOF)=0.27; Cost-weighted: FN = 2 x FP (train OOF)=0.34
+XGBoost 80-20: reproducible refit gives identical test probabilities,PASS,atol=1e-12
+XGBoost 80-20: saved predictions reproduce reported AUC,PASS,0.808889
+target encoding: every raw label maps to exactly one class,PASS,10 distinct label spellings
+"target encoding: values are {0,1}",PASS,"[np.int64(0), np.int64(1)]"
+no duplicate rows remain,PASS,rows=768

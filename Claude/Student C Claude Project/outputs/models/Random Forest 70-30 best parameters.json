@@ -1,0 +1,20 @@
+{
+  "best_params": {
+    "model__n_estimators": 300,
+    "model__min_samples_leaf": 8,
+    "model__max_samples": null,
+    "model__max_features": "sqrt",
+    "model__max_depth": 8,
+    "model__criterion": "entropy"
+  },
+  "best_cv_auc": 0.8372972972972974,
+  "seed": 42,
+  "chosen_calibration": "sigmoid",
+  "thresholds_from_train_oof": {
+    "Default 0.50": 0.5,
+    "F1-optimal (train OOF)": 0.4,
+    "Balanced-accuracy-optimal (train OOF)": 0.4,
+    "High sensitivity: recall >= 0.80 (train OOF)": 0.28,
+    "Cost-weighted: FN = 2 x FP (train OOF)": 0.4
+  }
+}

@@ -1,0 +1,9 @@
+,spearman_rho_with_outcome
+DiabetesPedigreeFunction,0.175
+BloodPressure,0.186
+Pregnancies,0.19
+SkinThickness,0.265
+Age,0.31
+BMI,0.312
+Insulin,0.368
+Glucose,0.489

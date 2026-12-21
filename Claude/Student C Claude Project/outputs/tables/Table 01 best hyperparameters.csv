@@ -1,0 +1,5 @@
+split,model,best_cv_auc,n_estimators,min_samples_leaf,max_samples,max_features,max_depth,criterion,subsample,reg_lambda,reg_alpha,min_child_weight,learning_rate,gamma,colsample_bytree
+70-30,Random Forest,0.8372972972972974,300,8.0,,sqrt,8,entropy,,,,,,,
+70-30,XGBoost,0.8314306035358667,100,,,,4,,0.8,5.0,0.1,8.0,0.02,0.3,0.6
+80-20,Random Forest,0.8410326688815062,200,12.0,0.85,log2,5,entropy,,,,,,,
+80-20,XGBoost,0.8394089147286821,100,,,,4,,0.8,5.0,0.1,8.0,0.02,0.3,0.6

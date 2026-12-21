@@ -1,0 +1,49 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "seed": 42,
+  "splits": {
+    "70-30": 0.3,
+    "80-20": 0.2
+  },
+  "quick_mode": false,
+  "bootstrap_resamples": 1000,
+  "runtime_seconds": 456.3,
+  "dataset": {
+    "input_file": "MLNN_assignment_data_2026A.xlsx",
+    "input_sha256": "2ebd4e0a537735aef28b16509c9d0a053b90ffafb55f7833e9a26f9a95009b94",
+    "header_row_zero_based": 1,
+    "raw_rows": 776,
+    "rows_after_cleaning": 768,
+    "positive_fraction": 0.3489583333333333,
+    "class_counts": {
+      "0": 500,
+      "1": 268
+    },
+    "missing_cells_per_feature": {
+      "Pregnancies": 25,
+      "Glucose": 39,
+      "BloodPressure": 63,
+      "SkinThickness": 227,
+      "Insulin": 410,
+      "BMI": 30,
+      "DiabetesPedigreeFunction": 0,
+      "Age": 2
+    },
+    "column_mapping": {
+      "Pregnancies": "Pregnancies ",
+      "Glucose": "glucose_level (mg/dL)",
+      "BloodPressure": "Blood Pressure",
+      "SkinThickness": "SKIN_THICKNESS",
+      "Insulin": "Insulin (mu U/ml)",
+      "BMI": "BMI",
+      "DiabetesPedigreeFunction": "Diabetes_Pedigree_Func",
+      "Age": " Age ",
+      "Outcome": "Outcome / Target"
+    }
+  }
+}

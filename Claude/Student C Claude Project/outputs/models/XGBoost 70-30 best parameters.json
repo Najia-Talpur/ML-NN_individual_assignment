@@ -1,0 +1,23 @@
+{
+  "best_params": {
+    "model__subsample": 0.8,
+    "model__reg_lambda": 5,
+    "model__reg_alpha": 0.1,
+    "model__n_estimators": 100,
+    "model__min_child_weight": 8,
+    "model__max_depth": 4,
+    "model__learning_rate": 0.02,
+    "model__gamma": 0.3,
+    "model__colsample_bytree": 0.6
+  },
+  "best_cv_auc": 0.8314306035358667,
+  "seed": 42,
+  "chosen_calibration": "sigmoid",
+  "thresholds_from_train_oof": {
+    "Default 0.50": 0.5,
+    "F1-optimal (train OOF)": 0.34,
+    "Balanced-accuracy-optimal (train OOF)": 0.38,
+    "High sensitivity: recall >= 0.80 (train OOF)": 0.26,
+    "Cost-weighted: FN = 2 x FP (train OOF)": 0.38
+  }
+}

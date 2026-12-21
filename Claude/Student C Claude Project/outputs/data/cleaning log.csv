@@ -1,0 +1,27 @@
+step,column,rows_affected,detail
+read workbook,-,776,header detected at zero-based row 1; fully blank rows dropped
+parse numeric: missing_text_tokens,Pregnancies,25,
+parse numeric: quoted_numbers,Pregnancies,43,
+parse numeric: blank_cells,Glucose,15,
+parse numeric: missing_text_tokens,Glucose,19,
+parse numeric: unit_suffix_removed,Glucose,66,
+parse numeric: blank_cells,BloodPressure,17,
+parse numeric: missing_text_tokens,BloodPressure,4,
+parse numeric: unit_suffix_removed,BloodPressure,67,
+parse numeric: blank_cells,Insulin,47,
+parse numeric: word_zero,Insulin,16,
+parse numeric: missing_text_tokens,BMI,21,
+parse numeric: decimal_comma,BMI,27,
+parse numeric: unit_suffix_removed,BMI,58,
+parse numeric: quoted_numbers,DiabetesPedigreeFunction,37,
+parse numeric: decimal_comma,DiabetesPedigreeFunction,82,
+target mapping,Outcome,776,"mapped with explicit dictionary: {""0"": 0, ""0.0"": 0, ""1"": 1, ""1.0"": 1, ""false"": 0, ""neg"": 0, ""negative"": 0, ""no"": 0, ""pos"": 1, ""positive"": 1, ""true"": 1, ""yes"": 1}"
+remove exact duplicate observations,all,8,first occurrence kept
+out-of-range -> missing,BloodPressure,9,"plausible range [20, 200]; offending values: [-999.0]"
+out-of-range -> missing,Age,2,"plausible range [0, 120]; offending values: [-25.0, 500.0]"
+zero -> missing (impossible/unrecorded),Glucose,5,domain rule
+zero -> missing (impossible/unrecorded),BloodPressure,33,domain rule
+zero -> missing (impossible/unrecorded),SkinThickness,227,domain rule
+zero -> missing (impossible/unrecorded),Insulin,363,domain rule
+zero -> missing (impossible/unrecorded),BMI,10,domain rule
+zeros kept (valid value),Pregnancies,108,zero pregnancies is valid

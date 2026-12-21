@@ -1,0 +1,9 @@
+,missing_pct_overall,Negative (0),Positive (1)
+Pregnancies,3.26,3.0,3.73
+Glucose,5.08,5.0,5.22
+BloodPressure,8.2,8.0,8.58
+SkinThickness,29.56,27.8,32.84
+Insulin,53.39,52.0,55.97
+BMI,3.91,3.6,4.48
+DiabetesPedigreeFunction,0.0,0.0,0.0
+Age,0.26,0.2,0.37
